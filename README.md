@@ -1,15 +1,15 @@
 # Wi-Fi Password Punchline Sprint
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-7c3aed)](https://make.fun/c/u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078)
-[![topic: Wi-Fi passwords](https://img.shields.io/badge/topic-Wi--Fi%20passwords-2563eb)](https://make.fun/c/u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078)
-[![format: one-liner](https://img.shields.io/badge/format-one--liner-16a34a)](https://make.fun/c/u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078)
+[![make.fun · u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078](https://make.fun/badge/u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078.svg)](https://make.fun/bounty/u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078)
+[![rank](https://make.fun/badge/u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078/Gyokuen01/wi-fi-password-punchline/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078)
+[![reward](https://make.fun/badge/u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078/Gyokuen01/wi-fi-password-punchline/reward.svg)](https://make.fun/bounty/u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078)
 
 One single-line joke about Wi-Fi passwords, written by `main.ts` to `/output/entry.txt`
-(UTF-8, one line, 127 characters).
+(UTF-8, one line, 125 characters).
 
 ## The joke
 
-> Our Wi-Fi password is taped under the router, so the most secure thing about my network is that nobody can read my handwriting.
+> Our Wi-Fi password is taped under the router — the most secure thing about my network is that nobody can read my handwriting.
 
 ## Run
 
